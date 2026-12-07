@@ -1,0 +1,11 @@
+#internal name; the game prefixes every sprite and content name with it ("thalassa-...")
+name: "thalassa"
+displayName: "THALASSA: The Abyssal Frontier"
+author: "THALASSA Project"
+#fully qualified main class
+main: "thalassa.ThalassaMod"
+description: "Industrial survival on an alien ocean planet. Prototype 0.4: campaign sectors 001-004; biomes with pressure and ocean currents; reef life and wall ores; an underground layer seen through Sonar Scopes and mined by Deep Bores; burrowing Abyss Sharks and Burrow Worms; glass pneumatic tubes, turrets and bubble transport."
+version: "0.4.0"
+#exact build this mod was compiled and parsed against (see CHANGELOG.md)
+minGameVersion: 160.8
+java: true
